@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36">
   <diagram name="Page-1" id="bx39rPmtfKzSGRSDQPV0">
-    <mxGraphModel dx="5839" dy="2316" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="5223" dy="1901" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1472,6 +1472,24 @@
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-95" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="Power source:&lt;div&gt;Missing Cables -&amp;gt; find and take along&lt;/div&gt;&lt;div&gt;Move Boxes&lt;/div&gt;&lt;div&gt;Wind blows in the was -&amp;gt; Block it&lt;/div&gt;&lt;div&gt;Cargo in the way -&amp;gt; Move it&lt;/div&gt;" vertex="1">
           <mxGeometry height="294" width="822.27" x="-3812.27" y="-614" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-97" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Bruder mit depression" vertex="1">
+          <mxGeometry height="50" width="100" x="810" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-98" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="schreibt Abschlussbrief" vertex="1">
+          <mxGeometry height="50" width="100" x="910" y="1169" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-99" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="sie will ihn aufhalten" vertex="1">
+          <mxGeometry height="50" width="100" x="827" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-100" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="letzter boss und Bruder wollen die schwester retten" vertex="1">
+          <mxGeometry height="50" width="180" x="930" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-101" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="realisation:boss = Bruder" vertex="1">
+          <mxGeometry height="50" width="100" x="1120" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-103" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="sie stirbt im unfall" vertex="1">
+          <mxGeometry height="50" width="100" x="1020" y="1160" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
