@@ -1471,37 +1471,67 @@
           <mxGeometry height="50" width="100" x="1120" y="1220" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Bruder wird gemobbt und hat depression. Er schreibt einen Abschlussbrief" vertex="1">
-          <mxGeometry height="60" width="120" x="960" y="1410" as="geometry" />
+          <mxGeometry height="60" width="120" x="1220" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Schwester findet Brief und will ihn aufhalten. Schreibt auf den alten Pager.&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="150" x="1090" y="1410" as="geometry" />
+          <mxGeometry height="60" width="150" x="1350" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-111" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Bruder hat schlechte und gute Erinnerungen. Entscheidet sich gegen Selbstmord" vertex="1">
-          <mxGeometry height="60" width="130" x="1250" y="1410" as="geometry" />
+          <mxGeometry height="60" width="130" x="1510" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-112" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Er kommt ins Krankenhaus und erfährt das die Schwester gestorben ist" vertex="1">
-          <mxGeometry height="60" width="140" x="1654" y="1410" as="geometry" />
+          <mxGeometry height="60" width="140" x="1914" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-113" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Streitet sich mit den Eltern. Emotionaler breakdown. Zieht aus" vertex="1">
-          <mxGeometry height="60" width="120" x="1808" y="1410" as="geometry" />
+          <mxGeometry height="60" width="120" x="2068" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-115" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Anruf von den Eltern das die Schwester im Krankenhaus ist." vertex="1">
-          <mxGeometry height="60" width="120" x="1390" y="1410" as="geometry" />
+          <mxGeometry height="60" width="120" x="1650" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-116" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Schwester hat einen Unfall" vertex="1">
-          <mxGeometry height="60" width="120" x="1520" y="1410" as="geometry" />
+          <mxGeometry height="60" width="120" x="1780" y="1340" as="geometry" />
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-117" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1190" y="1530" as="sourcePoint" />
-            <mxPoint x="1240" y="1480" as="targetPoint" />
+            <mxPoint x="1450" y="1460" as="sourcePoint" />
+            <mxPoint x="1500" y="1410" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-118" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1950" y="1530" as="sourcePoint" />
-            <mxPoint x="2000" y="1480" as="targetPoint" />
+            <mxPoint x="2210" y="1460" as="sourcePoint" />
+            <mxPoint x="2260" y="1410" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-120" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Bruder findet seinen alten Pager mit Nachrichten" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-122" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Deko haus. Sie gehen rein" vertex="1">
+          <mxGeometry height="60" width="120" x="1560" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-123" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="In &amp;nbsp;der Dunkelheit 18 j. Bruder mit pager wie er in Küche stand. Helden. hinter ihm.&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="1540" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-124" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Setzt sich und Käfig geht hoch" vertex="1">
+          <mxGeometry height="60" width="120" x="1680" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-125" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Monster schaut kurz aber geht nur in das haus." vertex="1">
+          <mxGeometry height="60" width="120" x="1810" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-126" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Haus ist grau mit ketten und Bretter vor den Fenster. Willkommensmatte andere herum" vertex="1">
+          <mxGeometry height="60" width="120" x="1940" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-127" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Matte umdrehen. Ketten lösen sich, Schlösser öffnen sich." vertex="1">
+          <mxGeometry height="60" width="120" x="2070" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-128" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sind &quot;original große&quot;. Alle Zimmer abgesperrt. Kinderzimmer offen. Teddy an Tür genagelt." vertex="1">
+          <mxGeometry height="60" width="140" x="1730" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-129" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kaputtes Spielzeug reparieren -&amp;gt; Farbe kommt wieder" vertex="1">
+          <mxGeometry height="60" width="120" x="1880" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="-PgHAJ7A-a0ZVLVM7cJb-130" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="1800" y="1790" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
